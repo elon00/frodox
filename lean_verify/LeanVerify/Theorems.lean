@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms frodox_reentrancy_blocked
+#print axioms frodox_underpaid_rejected
+#print axioms frodox_zero_owner_rejected
+#print axioms frodox_mint_preserves_cap
+#print axioms frodox_mint_conserves_supply_diff
+end LeanVerify
